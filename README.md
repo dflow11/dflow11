@@ -7,9 +7,9 @@ I'm currently a junior at the University of Illinois Chicago studying Computer S
   "PCPartPicker for Grainger." Describe a project and a budget, and Gemini picks the six best-fit Grainger products, then builds an editable cart with live totals and a budget tracker.  
   `Next.js` `TypeScript` `Supabase` `Gemini API`
 
-- **[Corazón](https://github.com/nicolasrufino/Corazon)** · *WildHacks 2026*  
-  Bilingual (Spanish/English) resource platform for Latino families in Chicago: a local organization finder, a plain-language explainer for official documents, and a voice assistant. I built the FastAPI backend, the Supabase schema, the scraper that collects the organization data, and the Railway deployment.  
-  `React` `TypeScript` `FastAPI` `Supabase` `Python`
+- **[Movie Finder](https://github.com/dflow11/front-end-project)** · *React + TMDB API*  
+  Browse popular movies, search any title, and keep a favorites list that persists between visits.  
+  `React` `Vite` `React Router` `TMDB API`
 
 - **[Into The Unknown](https://github.com/ompatel181005/IntoTheUnknown)** · *NASA Space Apps 2026, Planet X & SPHEREx challenge*  
   Turns NASA SPHEREx infrared sky images into a short flipbook, so anyone can check whether something in a patch of sky moved or changed brightness, the same "blinking" method used to find Pluto.
