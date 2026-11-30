@@ -3,7 +3,7 @@
 I'm currently a junior at the University of Illinois Chicago studying Computer Science with a minor in Mathematics, involved with the Honors College there and a first-generation college student. For me, CS was the path that allowed me to express my creativity and build projects and ideas that can not only benefit me, but the world. Right now I work part-time as a full-stack developer at UIC's College of Engineering IT team, building internal web apps with React, TypeScript, Node.js/Express and MySQL. I'm also president of LOGiCA, UIC's Hispanic CS organization, and some of my side projects come out of hackathons with that crew. I'm looking for Summer 2027 software engineering internships, so if you're hiring or want to talk about any of these projects, reach out on [LinkedIn](https://www.linkedin.com/in/diegoantonioflores/).
 
 ## Projects
-- **[Tool Smith](https://github.com/ab1kenobi/GraingerGang)** · ***SparkHacks 2026 Winner***  
+- **[Tool Smith](https://github.com/dflow11/ToolSmith)** · ***SparkHacks 2026 Winner***  
   "PCPartPicker for Grainger." Describe a project and a budget, and Gemini picks the six best-fit Grainger products, then builds an editable cart with live totals and a budget tracker.  
   `Next.js` `TypeScript` `Supabase` `Gemini API`
 
