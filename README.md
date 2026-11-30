@@ -11,8 +11,8 @@ I'm currently a junior at the University of Illinois Chicago studying Computer S
   Bilingual (Spanish/English) resource platform for Latino families in Chicago: a local organization finder, a plain-language explainer for official documents, and a voice assistant. I built the FastAPI backend, the Supabase schema, the scraper that collects the organization data, and the Railway deployment.  
   `React` `TypeScript` `FastAPI` `Supabase` `Python`
 
-- **[Into The Unknown](https://github.com/dflow11/IntoTheUnknown)** · *NASA Space Apps 2026, Planet X & SPHEREx challenge*  
-  Turns NASA SPHEREx infrared sky images into a short flipbook, so anyone can check whether something in a patch of sky moved or changed brightness, the same "blinking" method used to find Pluto. [Live app](https://ca-planetx-api.politesand-6f83d8b5.westus.azurecontainerapps.io)
+- **[Into The Unknown](https://github.com/ompatel181005/IntoTheUnknown)** · *NASA Space Apps 2026, Planet X & SPHEREx challenge*  
+  Turns NASA SPHEREx infrared sky images into a short flipbook, so anyone can check whether something in a patch of sky moved or changed brightness, the same "blinking" method used to find Pluto.
   `Python` `FastAPI` `Vite` `Azure`
 
 - **[nullgrid](https://github.com/dflow11/cachyos-personal-rice)**  
